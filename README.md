@@ -1,4 +1,8 @@
-# meeting_assistant_agent
+# Meeting assistant · From transcripts to tasks
+
+[**Replay the meeting ↗**](https://khushal-narsaria.github.io/meeting_assistant_agent/) · [Run it](#run-it) · [How it works](#how-it-works) · [Portfolio](https://khushal-narsaria.github.io/)
+
+Replay a sample meeting and compare the transcript with the assigned tasks. The evaluation shows what changes when code handles calendar arithmetic.
 
 ![tests](https://github.com/Khushal-Narsaria/meeting_assistant_agent/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.12-blue)
@@ -9,9 +13,7 @@
 
 An agent pipeline that turns a meeting transcript into **owned, dated tasks**: LLM extraction, code verification, Linear issues, a Slack recap and a summary. Deadlines come from a deterministic date tool rather than the model, and an 18-meeting evaluation shows why.
 
-**Project page:** https://khushal-narsaria.github.io/meeting_assistant_agent/
-
-![Project page replaying the recorded run](docs/screenshots/page-1280.png)
+![Meeting transcript and recorded output](docs/screenshots/page-1280.png)
 
 ![The Streamlit app in demo mode](docs/screenshots/app-demo.png)
 
