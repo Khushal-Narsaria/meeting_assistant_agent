@@ -67,6 +67,21 @@ footer{margin:96px 0 40px;color:var(--muted);font-size:13px;display:flex;justify
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:860px){.demo{grid-template-columns:1fr}.c3,.c2{grid-column:span 6}}
 @media (max-width:520px){.tablewrap{overflow-x:auto}.tablewrap table{min-width:520px}}
+
+
+:root{color-scheme:light;--bg:#f6f5f0;--surface:#fff;--surface-2:#edf3f1;--border:#d8dfdb;--text:#182622;--text-2:#465951;--muted:#5d6a65;--accent:#0e6955;--on-accent:white;--accent-2:#226451;--radius:10px}
+header{padding:clamp(26px,4vw,48px) 0;text-align:left}
+header h1{font:500 clamp(34px,4.6vw,62px)/1.08 Georgia,serif;letter-spacing:-.045em;max-width:24ch;margin:12px 0}
+header .sub{max-width:62ch;margin:14px 0 20px;font-size:17px}
+header .btns{justify-content:flex-start}
+.card{box-shadow:0 6px 18px #18372907;min-width:0}
+.steps li.on{color:var(--accent)}
+.notes{font-size:14px;line-height:1.7}
+#demo{border-top:1px solid var(--border);padding-top:26px}
+#demo h2{font-size:24px}
+#demo .lead{font-size:15px}
+#play{width:100%}
+
 </style>
 </head>
 <body>
@@ -78,17 +93,17 @@ footer{margin:96px 0 40px;color:var(--muted);font-size:13px;display:flex;justify
 </nav>
 <main id="main">
 <header>
-  <p class="kicker">$ meeting_assistant_agent --notes sample_meeting.txt</p>
-  <h1>From a meeting transcript<br>to <span>owned, dated tasks</span>.</h1>
-  <p class="sub">Extraction by an LLM, verification by code: owners must appear in the notes, deadlines are computed by a deterministic date tool, and tasks and the team recap are sent by ordinary API clients, not by the model.</p>
+  <p class="kicker">Meeting assistant</p>
+  <h1>Turn meeting notes into <span>assigned tasks.</span></h1>
+  <p class="sub">The assistant finds action items, checks each owner against the transcript and calculates deadlines before preparing a team recap.</p>
   <div class="btns">
-    <a class="btn primary" href="#demo">See the recorded run</a>
+    <a class="btn primary" href="#demo">View example</a>
     <a class="btn" href="https://github.com/Khushal-Narsaria/meeting_assistant_agent#run-it" rel="noopener">Run it locally</a>
   </div>
 </header>
 
 <section id="demo" aria-labelledby="demo-h">
-  <h2 id="demo-h">Recorded run</h2>
+  <h2 id="demo-h">Transcript and action items</h2>
   <p class="lead">Output captured from <b>llama3.2:3b</b> on the bundled sample meeting, shown exactly as produced. This page does not run a model; clone the repo and run it locally for live processing.</p>
   <div class="demo">
     <div class="card">
